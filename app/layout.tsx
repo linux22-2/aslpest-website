@@ -12,7 +12,7 @@ const inter = Inter({
 
 export const metadata: Metadata = {
   // metadataBase: new URL(""),
-  title: "ASL Pest Control Servies",
+  title: "ASL Pest Control Services",
   description:
     "Trusted pest and termite defense. Family-safe treatments for ants, rodents, termites, spiders, roaches, and more — backed by a 100% satisfaction guarantee. Free inspections, fast service.",
   icons: {
