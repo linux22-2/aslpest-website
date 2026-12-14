@@ -30,7 +30,7 @@ export default function PrivacyPolicy() {
         <section className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <div className="text-xs font-bold text-[#4E9B2D] uppercase tracking-widest mb-3">Legal</div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-[#16243D] mb-3">Privacy Policy</h1>
-          <p className="text-sm text-[#566072] mb-10">Last updated: August 4, 2026</p>
+          <p className="text-sm text-[#566072] mb-10">Last updated: January 06, 2027</p>
 
           <div className="space-y-10 text-[#566072] leading-relaxed">
             <div>
@@ -150,7 +150,7 @@ export default function PrivacyPolicy() {
               </p>
             </div>
 
-            <div>
+            {/* <div>
               <h2 className="text-xl font-bold text-[#16243D] mb-4">California Privacy Rights</h2>
               <p>
                 California residents may have the right to know what personal information we collect, request a copy of
@@ -159,13 +159,13 @@ export default function PrivacyPolicy() {
                 discriminate against you for exercising these rights. To make a request, contact us using the details
                 below.
               </p>
-            </div>
+            </div> */}
 
             <div>
               <h2 className="text-xl font-bold text-[#16243D] mb-4">Children&apos;s Privacy</h2>
               <p>
                 Our website and services are intended for adults. We do not knowingly collect personal information from
-                children under 13. If you believe a child has provided us with personal information, contact us and we
+                children under 18. If you believe a child has provided us with personal information, contact us and we
                 will delete it.
               </p>
             </div>

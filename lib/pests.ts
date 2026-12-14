@@ -34,7 +34,7 @@ export const PESTS: Pest[] = [
     intro:
       "Ants are the most common call we get. A few scouts on the counter usually mean a colony of thousands is already established nearby — and killing the trail you can see does nothing to the nest you can't.",
     origin:
-      "The Argentine ant, the species behind most local invasions, is native to the Paraná River basin of South America and arrived in the United States in the late 1800s. In California it now forms enormous multi-queen \"supercolonies\" that can stretch across entire neighborhoods. Carpenter ants and odorous house ants are also common here. Ants push indoors when the weather turns dry or after heavy rain, hunting for the water and sugars your kitchen provides.",
+      "The ghost ant and black crazy ant, the species behind most local home invasions, are fast-spreading tropical tramp ants found throughout Tamil Nadu. Across cities and towns from Chennai to Kanchipuram, they form interconnected, multi-queen colonies that can stretch across entire apartment complexes and neighborhoods. Large black carpenter ants and stinging tropical fire ants are also common here. Ants push indoors during peak summer heat or after heavy monsoon rains, hunting for the water, oils, and sugars your kitchen provides.",
     lifecycle:
       "Ants develop through complete metamorphosis — egg, larva, pupa, then adult — inside a colony of egg-laying queens, sterile female workers, and seasonal winged reproductives. Argentine colonies rarely swarm; instead they \"bud,\" splitting off a queen and a group of workers to start a satellite nest a few feet away. That budding is exactly why over-the-counter sprays backfire: they scatter the colony into several new ones.",
     damage:
@@ -48,7 +48,7 @@ export const PESTS: Pest[] = [
     ],
     treatment:
       "We identify the species first, then use targeted baits that foraging workers carry back to the queens — collapsing the colony at its source — combined with treatment of entry points and an exterior barrier to stop re-entry.",
-    meta: "Argentine, carpenter, and odorous house ants — where they come from, how their colonies grow, the damage they cause, and how Guardian eliminates them at the source.",
+    meta: "Argentine, carpenter, and odorous house ants — where they come from, how their colonies grow, the damage they cause, and how ASL Pest Control eliminates them at the source.",
   },
   {
     slug: "termites",
@@ -60,7 +60,7 @@ export const PESTS: Pest[] = [
     intro:
       "Termites feed on your home 24 hours a day and can do it for years before a single sign shows. By the time damage is visible, the colony is often well established — which is why inspection matters more with termites than almost any other pest.",
     origin:
-      "Two types dominate Southern California. Subterranean termites (Reticulitermes) live in the soil and build pencil-thin mud tubes to reach the wood above ground. Western drywood termites (Incisitermes) skip the soil entirely and live inside dry, sound wood — attic rafters, eaves, window frames, even furniture. Termites are among the oldest social insects on Earth, and every colony traces back to a single pair of winged swarmers that paired off and found a home.",
+      "Two types dominate Tamil Nadu. Subterranean termites (Odontotermes) live in the soil and build pencil-thin mud tubes along walls and foundations to reach the wood above ground. Drywood termites (Cryptotermes) skip the soil entirely and live inside dry, seasoned wood — door frames, window frames, wardrobes, modular cabinets, even furniture. Termites are among the oldest social insects on Earth, and every colony traces back to a single pair of winged swarmers (eesal) that paired off after the rains and found a home.",
     lifecycle:
       "A colony grows through egg and nymph stages into distinct castes: workers that feed on wood, soldiers that defend the nest, and reproductives. Once a colony matures — usually two to five years — it releases winged swarmers in spring and summer to start new colonies elsewhere. A single mature colony can number from tens of thousands to well over a million termites, and a queen can live for many years.",
     damage:
@@ -87,7 +87,7 @@ export const PESTS: Pest[] = [
     intro:
       "Rats and mice want the same three things your home offers: warmth, food, and shelter. Once they're inside the walls or attic, a small problem multiplies quickly — and the chewing they do is both a fire risk and a health risk.",
     origin:
-      "The Norway rat, roof rat, and house mouse all originated in Asia and spread worldwide alongside human trade. Along the California coast the roof rat is especially common, nesting high in attics, palm trees, and dense vines rather than in burrows. All three are \"commensal\" rodents — they've evolved to live right alongside people, which is why sanitation alone rarely keeps them out.",
+      "The roof rat, house mouse, and bandicoot rat are native to Asia and have thrived alongside human settlements for centuries. Across Tamil Nadu, the agile roof rat is especially common indoors—nesting high in false ceilings, lofts, and coconut palms—while bandicoots and brown rats burrow along storm drains, compound walls, and godowns. All three are 'commensal' rodents — they've evolved to live right alongside people, which is why sanitation alone rarely keeps them out.",
     lifecycle:
       "Rodents breed relentlessly. A house mouse reaches maturity in about six weeks and a female can produce up to eight or more litters a year, several pups at a time. Rats aren't far behind. That math means a single pair can become dozens within a few months, so an infestation that seems minor today can be a serious one by next season.",
     damage:
@@ -114,7 +114,7 @@ export const PESTS: Pest[] = [
     intro:
       "Cockroaches are more than unsettling — they're a documented trigger for asthma and allergies, especially in children. For every roach you see in daylight, many more are tucked into the warm, damp voids of your home.",
     origin:
-      "The German cockroach, the small species that infests kitchens and bathrooms, likely originated in Southeast Asia and is now the most common indoor roach in the world. The larger American cockroach came from Africa and favors sewers, drains, and crawlspaces, while the Oriental cockroach seeks out cool, damp areas. All of them thrive wherever warmth, moisture, and food come together.",
+      "The German cockroach, the small species that infests modular kitchens, appliances, and bathrooms, originated in Southeast Asia and is the most common indoor roach across Tamil Nadu homes and restaurants. The larger reddish-brown American cockroach favors sewers, septic tanks, and bathroom floor drains, while the brown-banded cockroach seeks out warmer, drier spots like wooden wardrobes and switchboards. All of them thrive wherever warmth, moisture, and food come together.",
     lifecycle:
       "Cockroaches develop through incomplete metamorphosis — egg, nymph, adult, with no pupal stage. Females carry an egg case, or ootheca, holding 30 to 40 or more eggs. German cockroaches reproduce the fastest of any household roach: under good conditions, a single female and her offspring can produce thousands in a year, which is how a light infestation explodes so quickly.",
     damage:
@@ -141,7 +141,7 @@ export const PESTS: Pest[] = [
     intro:
       "Most spiders around a home are harmless hunters that actually keep other insects in check. The problem is the two that aren't: the native western black widow and the invasive brown widow, both of which have made themselves at home across Southern California.",
     origin:
-      "The western black widow is native to the region, while the brown widow is a more recent invader that has spread rapidly through Southern California over the past two decades. Both prefer quiet, undisturbed spots — garage corners, eaves, woodpiles, patio furniture, and the underside of railings and pots. Where insect prey is plentiful, spiders follow.",
+      "The western black widow is native to the region, while the brown widow is a more recent invader that has spread rapidly through India over the past two decades. Both prefer quiet, undisturbed spots — garage corners, eaves, woodpiles, patio furniture, and the underside of railings and pots. Where insect prey is plentiful, spiders follow.",
     lifecycle:
       "Spiders hatch from silk egg sacs — a single widow sac can hold hundreds of eggs. The tiny spiderlings often disperse on strands of silk carried by the wind, then molt repeatedly as they grow. Females are the long-lived sex, surviving one to three years, and it's the female widow that builds the tangled, strong-strand webs low to the ground where people and pets encounter her.",
     damage:
@@ -193,7 +193,7 @@ export const PESTS: Pest[] = [
     intro:
       "Mosquitoes have gone from a dusk-only nuisance to an all-day problem in Southern California, thanks to invasive species that bite in broad daylight and breed in the smallest amounts of standing water. Beyond the itch, they're the deadliest disease carriers on the planet.",
     origin:
-      "Two invasive species, Aedes aegypti and the Asian tiger mosquito (Aedes albopictus), are now established across California. Unlike the native mosquitoes people grew up with, these are aggressive daytime biters that breed in tiny containers — a saucer under a potted plant, a clogged gutter, a forgotten bucket. Native Culex mosquitoes are still around too and are the main carriers of West Nile virus.",
+      "Two invasive species, Aedes aegypti and the Asian tiger mosquito (Aedes albopictus), are now established across India. Unlike the native mosquitoes people grew up with, these are aggressive daytime biters that breed in tiny containers — a saucer under a potted plant, a clogged gutter, a forgotten bucket. Native Culex mosquitoes are still around too and are the main carriers of West Nile virus.",
     lifecycle:
       "Mosquitoes pass through four stages — egg, larva, pupa, and adult — and every stage but the adult happens in water. Eggs are laid on or near standing water and can hatch in as little as a week; Aedes eggs can even survive dry for months and hatch once they're flooded. Only females bite, because they need a blood meal to produce eggs, and adults live for several weeks.",
     damage:

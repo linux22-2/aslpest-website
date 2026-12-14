@@ -2,9 +2,9 @@ import type { Metadata } from "next";
 import { PHONE_DISPLAY, PHONE_HREF, EMAIL } from "@/lib/site";
 
 export const metadata: Metadata = {
-  title: "Terms & Conditions | Guardian Pest & Termite Defense",
+  title: "Terms & Conditions | ASL Pest Control",
   description:
-    "Terms and conditions for Guardian Pest & Termite Defense, including our SMS messaging program terms, opt-out instructions, and service terms.",
+    "Terms and conditions for ASL Pest Control, including our SMS messaging program terms, opt-out instructions, and service terms.",
 };
 
 export default function Terms() {
@@ -30,13 +30,13 @@ export default function Terms() {
         <section className="max-w-3xl mx-auto px-4 sm:px-6 lg:px-8 py-16">
           <div className="text-xs font-bold text-[#4E9B2D] uppercase tracking-widest mb-3">Legal</div>
           <h1 className="text-3xl sm:text-4xl font-extrabold text-[#16243D] mb-3">Terms &amp; Conditions</h1>
-          <p className="text-sm text-[#566072] mb-10">Last updated: August 4, 2026</p>
+          <p className="text-sm text-[#566072] mb-10">Last updated: January 06, 2027</p>
 
           <div className="space-y-10 text-[#566072] leading-relaxed">
             <div>
               <h2 className="text-xl font-bold text-[#16243D] mb-4">Agreement to These Terms</h2>
               <p>
-                These Terms &amp; Conditions govern your use of the Guardian Pest &amp; Termite Defense website, your
+                These Terms &amp; Conditions govern your use of the ASL Pest Control website, your
                 requests for service, and your participation in our SMS messaging program. By using this website,
                 submitting a request, or opting in to text messages, you agree to these terms.
               </p>
@@ -47,7 +47,7 @@ export default function Terms() {
               <h2 className="text-xl font-bold text-[#16243D] mb-4">SMS Messaging Program Terms</h2>
 
               <p className="mb-3">
-                <span className="font-semibold text-[#16243D]">Program name:</span> Guardian Pest &amp; Termite Defense.
+                <span className="font-semibold text-[#16243D]">Program name:</span> ASL Pest Control SMS Messaging Program
               </p>
 
               <p className="mb-3">
@@ -190,7 +190,7 @@ export default function Terms() {
             <div>
               <h2 className="text-xl font-bold text-[#16243D] mb-4">Contact Us</h2>
               <p>
-                Guardian Pest &amp; Termite Defense · San Diego, CA ·{" "}
+                ASL Pest Control Services · Walajabad, Tamil Nadu ·{" "}
                 <a href={PHONE_HREF} className="text-[#4E9B2D] font-semibold hover:underline">
                   {PHONE_DISPLAY}
                 </a>{" "}
@@ -207,7 +207,7 @@ export default function Terms() {
       {/* Simple footer */}
       <footer className="bg-[#0f1a2e] text-white/70 py-8">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 flex flex-col md:flex-row gap-3 md:items-center md:justify-between">
-          <p className="text-xs">© 2026 Guardian Pest &amp; Termite Defense. All rights reserved.</p>
+          <p className="text-xs">© 2027 ASL Pest Control Services. All rights reserved.</p>
           <p className="text-xs text-white/50">
             <a href="/" className="hover:text-white transition-colors">Home</a>
             <span className="mx-2">·</span>

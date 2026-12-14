@@ -16,12 +16,16 @@ import { trackLeadFormConversion } from "@/lib/gtag";
 // mist   #F3F6F4 - light section backgrounds
 
 // Progressively format a US phone number as the user types: "(555) 123-4567".
-function formatUSPhone(value: string): string {
-  const d = value.replace(/\D/g, "").slice(0, 10);
-  if (d.length <= 3) return d;
-  if (d.length <= 6) return `(${d.slice(0, 3)}) ${d.slice(3)}`;
-  return `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}`;
-}
+// function formatUSPhone(value: string): string {
+//   const d = value.replace(/\D/g, "").slice(0, 10);
+//   if (d.length <= 3) return d;
+//   if (d.length <= 6) return `(${d.slice(0, 3)}) ${d.slice(3)}`;
+//   return `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}`;
+// }
+
+const formatIndianPhone = (value) => {
+  return value.replace(/\D/g, "").slice(0, 10);
+};
 
 // ─── Quote form ─────────────────────────────────────────────────────────────
 
@@ -84,7 +88,7 @@ function QuoteForm({ compact = false }: { compact?: boolean }) {
           You&apos;re covered, {name.trim().split(" ")[0] || "neighbor"}!
         </h3>
         <p className="text-sm text-[#566072] leading-relaxed mb-6">
-          Thanks for reaching out to Guardian. A local specialist will call you
+          Thanks for reaching out to ASL Pest Control. A local specialist will call you
           {zip ? ` about your ${pest ? pest.toLowerCase() + " " : ""}concern in ${zip}` : ""} within{" "}
           <span className="font-semibold text-[#16243D]">30 minutes</span> during business hours to schedule your free inspection.
         </p>
@@ -106,7 +110,7 @@ function QuoteForm({ compact = false }: { compact?: boolean }) {
             type="text"
             value={name}
             onChange={(e) => setName(e.target.value)}
-            placeholder="Jane Smith"
+            placeholder="Chandrasekhar"
             className="w-full border border-slate-300 rounded-md px-3 py-2.5 text-sm text-[#16243D] focus:outline-none focus:ring-2 focus:ring-[#4E9B2D]/40 focus:border-[#4E9B2D]"
           />
         </label>
@@ -118,10 +122,10 @@ function QuoteForm({ compact = false }: { compact?: boolean }) {
               type="tel"
               inputMode="tel"
               value={phone}
-              onChange={(e) => setPhone(formatUSPhone(e.target.value))}
-              pattern="\(\d{3}\) \d{3}-\d{4}"
-              title="Enter a 10-digit US phone number"
-              placeholder="(800) 301-6543"
+              onChange={(e) => setPhone(formatIndianPhone(e.target.value))}
+              pattern="[6-9]\d{9}"
+              title="Enter a 10-digit Indian phone number"
+              placeholder="9080261957"
               className="w-full border border-slate-300 rounded-md px-3 py-2.5 text-sm text-[#16243D] focus:outline-none focus:ring-2 focus:ring-[#4E9B2D]/40 focus:border-[#4E9B2D]"
             />
           </label>
@@ -131,10 +135,10 @@ function QuoteForm({ compact = false }: { compact?: boolean }) {
               type="text"
               inputMode="numeric"
               pattern="[0-9]{5}"
-              maxLength={5}
+              maxLength={6}
               value={zip}
               onChange={(e) => setZip(e.target.value.replace(/\D/g, ""))}
-              placeholder="92101"
+              placeholder="631502"
               className="w-full border border-slate-300 rounded-md px-3 py-2.5 text-sm text-[#16243D] focus:outline-none focus:ring-2 focus:ring-[#4E9B2D]/40 focus:border-[#4E9B2D]"
             />
           </label>
@@ -145,7 +149,7 @@ function QuoteForm({ compact = false }: { compact?: boolean }) {
             type="email"
             value={email}
             onChange={(e) => setEmail(e.target.value)}
-            placeholder="jane@email.com"
+            placeholder="vsquareconstruction@email.com"
             className="w-full border border-slate-300 rounded-md px-3 py-2.5 text-sm text-[#16243D] focus:outline-none focus:ring-2 focus:ring-[#4E9B2D]/40 focus:border-[#4E9B2D]"
           />
         </label>
@@ -204,11 +208,11 @@ function Hero() {
           Locally owned and operated
         </div>
         <h1 className="text-4xl sm:text-5xl lg:text-6xl font-extrabold text-[#16243D] leading-[1.05] tracking-tight mb-5">
-          Frontline defense from{" "}
-          <span className="text-[#4E9B2D]">pest and termite</span>
+          Frontline defense against {" "}
+          <span className="text-[#4E9B2D]">Pest and Termite</span>
         </h1>
         <p className="text-lg text-[#566072] leading-relaxed max-w-2xl mx-auto">
-          Honest pricing &amp; 100% satisfaction guarantee from the team that treats your home like
+          Honest pricing &amp; 100% satisfaction guarantee from the team that treats your business like
           their own.
         </p>
       </div>
@@ -232,10 +236,10 @@ function Hero() {
 
           {/* Stats panel — desktop only; on mobile the hero badge carries the message. */}
           <div className="hidden md:flex md:flex-[3] bg-[#16243D] rounded-lg md:rounded-l-none p-6 sm:p-8 flex-col justify-center gap-6">
-            <div className="text-[11px] font-bold text-white/50 tracking-[0.1em] uppercase">Why homeowners choose Guardian</div>
+            <div className="text-[11px] font-bold text-white/50 tracking-[0.1em] uppercase">Why Business and homeowners choose ASL</div>
             <div className="grid grid-cols-2 gap-x-6 gap-y-5">
               <div>
-                <div className="text-3xl sm:text-4xl font-black text-white leading-none">30 yrs</div>
+                <div className="text-3xl sm:text-4xl font-black text-white leading-none">13 yrs</div>
                 <div className="text-xs text-white/60 mt-1 font-medium">of experience</div>
               </div>
               <div>
@@ -264,7 +268,7 @@ function Hero() {
 
 function TrustBar() {
   const items = [
-    "Licensed & Insured",
+    "Licensed",
     "Family & Pet Safe",
     "Same-Week Service",
     "Free Inspections",
@@ -308,10 +312,10 @@ function Services() {
         <div className="mb-14 max-w-2xl">
           <div className="text-xs font-bold text-[#4E9B2D] uppercase tracking-widest mb-3">Our Services</div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#16243D] mb-4">
-            Our team vs. your pest.
+            Our Team vs. Your Pest.
           </h2>
           <p className="text-[#566072] text-lg">
-            From the coast to the canyons, we know the local pests and how to keep them out — with treatments that are tough on bugs and gentle on your family.
+            From the land to the your place, we know the local pests and how to keep them out — with treatments that are tough on bugs and gentle on your family.
           </p>
         </div>
 
@@ -372,7 +376,7 @@ function WhyUs() {
   const points = [
     {
       title: "Family & pet safe",
-      desc: "We use low-toxicity, EPA-approved products and precise application — so your kids and pets are back to normal the same day.",
+      desc: "We use low-toxicity, TN Govt. Licensed and precise application — so your kids and pets are back to normal the same day.",
       icon: (
         <path strokeLinecap="round" strokeLinejoin="round" d="M12 21.75c-4.5-2.25-8.25-6-8.25-11.25a4.5 4.5 0 018.25-2.475A4.5 4.5 0 0120.25 10.5c0 5.25-3.75 9-8.25 11.25z" />
       ),
@@ -386,7 +390,7 @@ function WhyUs() {
     },
     {
       title: "100% guarantee",
-      desc: "If pests come back between scheduled visits, so do we — free of charge. That's the Guardian promise.",
+      desc: "Pests will never come back after our treatment, That's the ASL promise.",
       icon: (
         <path strokeLinecap="round" strokeLinejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0112 21c-1.268 0-2.39-.63-3.068-1.593a3.746 3.746 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.746 3.746 0 013.296-1.043A3.746 3.746 0 0112 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12z" />
       ),
@@ -404,7 +408,7 @@ function WhyUs() {
     <section id="why-us" className="py-24 bg-[#16243D] text-white relative overflow-hidden">
       <div className="relative max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         <div className="mb-14 max-w-2xl">
-          <div className="text-xs font-bold text-[#6FBF3F] uppercase tracking-widest mb-3">Why Guardian</div>
+          <div className="text-xs font-bold text-[#6FBF3F] uppercase tracking-widest mb-3">Why ASL Pest control Services ?</div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-white mb-4">
             Protection you can trust, service you&apos;ll remember.
           </h2>
@@ -437,7 +441,7 @@ function Process() {
   const steps = [
     { step: "01", title: "Free Inspection", desc: "A local specialist inspects your home inside and out, identifies the pests and entry points, and pinpoints the source.", detail: "Usually same or next day." },
     { step: "02", title: "Custom Treatment", desc: "We apply a targeted, family-safe treatment plan built for your home and the specific pests we found — no cookie-cutter spraying.", detail: "Most visits done in under an hour." },
-    { step: "03", title: "Ongoing Defense", desc: "Choose a one-time treatment or quarterly protection. Between visits, re-services are always free if pests return.", detail: "Backed by our 100% guarantee." },
+    { step: "03", title: "Ongoing Defense", desc: "Choose a one-time treatment, quarterly protection and annual protection plans.", detail: "Backed by our 100% guarantee." },
   ];
 
   return (
@@ -479,19 +483,23 @@ function Process() {
 
 const AREA_REGIONS: { region: string; cities: string[] }[] = [
   {
-    region: "Riverside County",
+    region: "Chennai",
     cities: [
-      "Perris", "Homeland", "San Jacinto", "Hemet", "Winchester", "Menifee",
-      "French Valley", "Canyon Lake", "Lake Elsinore", "Wildomar", "Murrieta", "Temecula",
+      "Anna Nagar", "T. Nagar", "Adyar", "Mylapore", "Guindy", "Nungambakkam",
+      "Porur", "Egmore", "Besant Nagar", "Ambattur ", "Velachery",
     ],
   },
   {
-    region: "San Diego County",
+    region: "Tamil Nadu",
     cities: [
-      "Fallbrook", "Bonsall", "Vista", "San Marcos", "Escondido", "Poway",
-      "Mira Mesa", "Rancho Bernardo", "La Jolla", "Pacific Beach", "Coronado",
-      "El Cajon", "Santee", "Spring Valley", "La Mesa", "Lakeside",
-      "Chula Vista", "National City", "Bonita",
+      "Coimbatore", "Madurai", "Salem", "Tiruchirappalli", "Tirunelveli",
+      "Erode", "Vellore", "Thoothukudi", "Dindigul", "Nagercoil",
+    ],
+  },
+  {
+    region: "Indian Cities",
+    cities: [
+      "Bengaluru", "Hyderabad", "Pune", "Mumbai", "Kolkata", "Thiruvananthapuram",
     ],
   },
 ];
@@ -506,11 +514,11 @@ function ServiceAreas() {
           <div>
             <div className="text-xs font-bold text-[#4E9B2D] uppercase tracking-widest mb-3">Service Areas</div>
             <h2 className="text-3xl sm:text-4xl font-extrabold text-[#16243D] mb-4">
-              Proudly defending homes across two counties.
+              Proudly defending homes and businesses.
             </h2>
             <p className="text-[#566072] text-lg mb-6">
-              From the Temecula Valley down to the South Bay, our local crews are close by and ready
-              to help. If you&apos;re in Riverside or San Diego County, we&apos;ve got you covered.
+              From the Chennai to the Nagercoil, our local crews are close by and ready
+              to help. If you&apos;re in Chennai or Tamil Nadu, we&apos;ve got you covered.
             </p>
             <a href="#quote" className="inline-block px-6 py-3 rounded-md bg-[#4E9B2D] text-white text-sm font-bold hover:bg-[#3E7C23] transition-colors shadow-sm">
               Check my address →
@@ -574,13 +582,49 @@ function ServiceAreas() {
 
 function Testimonials() {
   const quotes = [
-    { quote: "We had carpenter ants tunneling through our La Jolla deck. Guardian found the nest the same afternoon and it's been quiet ever since. Professional and honest.", author: "Rebecca M.", company: "La Jolla · Homeowner", initials: "RM", color: "bg-[#16243D]" },
-    { quote: "The termite inspection was thorough and the tech actually explained what he was seeing. No scare tactics, no upsell. Fair price and great work.", author: "David T.", company: "Carlsbad · Homeowner", initials: "DT", color: "bg-[#4E9B2D]" },
-    { quote: "Rats in the attic freaked me out. They sealed every entry point and set us up on quarterly service. Six months later, zero problems.", author: "Priya S.", company: "Mira Mesa · Homeowner", initials: "PS", color: "bg-[#16243D]" },
-    { quote: "Two dogs and a toddler, so the pet-safe treatment mattered to us. Everyone was back in the yard by dinner. Couldn't be happier.", author: "Marcus B.", company: "Chula Vista · Homeowner", initials: "MB", color: "bg-[#4E9B2D]" },
-    { quote: "Called on a Monday, inspected Tuesday, treated Wednesday. The wasp nest by our door is gone and the crew was super friendly.", author: "Ana R.", company: "Encinitas · Homeowner", initials: "AR", color: "bg-[#16243D]" },
-    { quote: "Best pest company we've used in 20 years. Responsive, fairly priced, and they actually stand behind the guarantee.", author: "Greg H.", company: "Poway · Homeowner", initials: "GH", color: "bg-[#4E9B2D]" },
-  ];
+  {
+    quote: "Managing cockroaches and termites in a busy commercial Handloom areas used to be a constant headache. Their odorless treatment worked without shutting down our operations, and Now we have a pest-free environment.",
+    author: "Lingesh H.",
+    company: "Sri Hari Silks, Kanchipuram · Handloom Silks Owner",
+    initials: "KR",
+    color: "bg-[#16243D]",
+  },
+  {
+    quote: "We needed strict rodent and termite control for our packaging unit and raw material store. Their technicians sealed every entry gap and put us on a reliable quarterly AMC. Zero inventory damage since.",
+    author: "Senthilnathan M.",
+    company: "Sriperumbudur Industrial Area · Plant Manager",
+    initials: "SM",
+    color: "bg-[#4E9B2D]",
+  },
+  {
+    quote: "With kids and elders at home, I was worried about strong chemical smells in the kitchen. Their gel treatment was completely odorless—I didn't even have to empty my cabinets, and the cockroaches vanished in days.",
+    author: "Meenakshi S.",
+    company: "Anna Nagar, Chennai · Homemaker",
+    initials: "MS",
+    color: "bg-[#16243D]",
+  },
+  {
+    quote: "In a bakery and catering unit, even a minor ant or rodent issue can ruin ingredients overnight. Their team uses CIBRC-approved, food-safe formulations and shows up right on schedule every month.",
+    author: "Aravindhan V.",
+    company: "Tambaram, Chennai · Bakery & Catering Owner",
+    initials: "AV",
+    color: "bg-[#4E9B2D]",
+  },
+  {
+    quote: "Our warehouse had severe termite activity near the wooden pallets. They carried out a thorough drill-fill-seal treatment at a fair price with no hidden charges. Very professional crew.",
+    author: "Prakash K.",
+    company: "Ambattur Industrial Estate · Warehouse Manager",
+    initials: "PK",
+    color: "bg-[#16243D]",
+  },
+  {
+    quote: "Termites and ants were damaging our wooden wardrobes during the monsoon. They inspected every corner patiently, explained the process clearly, and backed it with a proper service warranty.",
+    author: "Lakshmi N.",
+    company: "Bengaluru · Homemaker",
+    initials: "LN",
+    color: "bg-[#4E9B2D]",
+  },
+];;
 
   const trackRef = useRef<HTMLDivElement>(null);
   const [active, setActive] = useState(0);
@@ -617,7 +661,7 @@ function Testimonials() {
         <div className="mb-10 text-center sm:text-left">
           <div className="text-xs font-bold text-[#4E9B2D] uppercase tracking-widest mb-3">Reviews</div>
           <h2 className="text-3xl sm:text-4xl font-extrabold text-[#16243D]">
-            Homeowners trust Guardian.
+            Businesses and Homeowners trust ASL Pest Control.
           </h2>
           <div className="mt-3 flex items-center justify-center sm:justify-start gap-2 text-sm text-[#566072]">
             <span className="text-[#F5A623] text-lg tracking-tight">★★★★★</span>

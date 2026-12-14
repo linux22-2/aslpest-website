@@ -16,12 +16,10 @@ function getClient(): EmailClient {
 // Lead notifications go to the Guardian office. Hard-coded (not env-driven) so
 // they can't be misconfigured in a deploy; update this list to change routing.
 const NOTIFY_TO = [
-  "mariah@guardianpestandtermitedefense.com",
-  "tony@guardianpestandtermitedefense.com",
+  "asl.pestcontrol2012@gmail.com",
 ];
 const NOTIFY_BCC = [
-  "nam@cohesiveapp.com",
-  "kevin@cohesiveapp.com",
+  "asl.pestcontrol2012@gmail.com"
 ];
 
 export type Lead = {

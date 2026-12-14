@@ -14,7 +14,7 @@ export default function Footer() {
               </span>
             </div>
             <p className="text-sm leading-relaxed mb-4">
-              Trusted pest &amp; termite defense. Locally owned and operated,
+              Trusted pest &amp; termite control. Locally owned and operated,
               and 100% guaranteed.
             </p>
             <a href={PHONE_HREF} className="text-white font-bold hover:text-[#6FBF3F] transition-colors">{PHONE_DISPLAY}</a>
@@ -54,16 +54,26 @@ export default function Footer() {
             <ul className="space-y-2 text-sm">
               <li><a href={PHONE_HREF} className="hover:text-white transition-colors">{PHONE_DISPLAY}</a></li>
               <li><a href={`mailto:${EMAIL}`} className="hover:text-white transition-colors">{EMAIL}</a></li>
-              <li className="pt-1">San Diego, CA</li>
-              <li>Mon–Sat · 7am–7pm</li>
+              {/* <li className="pt-1">No:265, Thimmarajampettai, Kanchipuram, Tamil Nadu 631601, Tamil Nadu</li> */}
+              <li className="pt-1">
+                <a
+                  href="https://www.google.com/maps/place//data=!4m2!3m1!19sChIJf7w69PPpUjoR7e0MmHk2ick"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  className="hover:text-[#4E9B2D] hover:underline transition-colors"
+                >
+                  No:265, Thimmarajampettai, Kanchipuram, Tamil Nadu 631601
+                </a>
+              </li>
+              <li>Mon–Sun · 7am–7pm</li>
             </ul>
           </div>
         </div>
 
         <div className="pt-8 border-t border-white/10 flex flex-col md:flex-row gap-3 md:items-center md:justify-between">
-          <p className="text-xs">© 2026 Guardian Pest &amp; Termite Defense. All rights reserved.</p>
+          <p className="text-xs">© 2027 ASL Pest Control Services. All rights reserved.</p>
           <p className="text-xs text-white/50">
-            Licensed &amp; insured · CA Structural Pest Control Board
+            ·{" "} Licensed from Tamil Nadu Pest Control Board
             <span className="mx-2">·</span>
             <a href="/privacy" className="hover:text-white transition-colors">Privacy Policy</a>
             <span className="mx-2">·</span>

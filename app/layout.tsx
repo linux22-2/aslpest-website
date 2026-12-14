@@ -11,18 +11,18 @@ const inter = Inter({
 });
 
 export const metadata: Metadata = {
-  metadataBase: new URL("https://guardianpestdefense.com"),
-  title: "Guardian Pest & Termite Defense | San Diego Pest Control",
+  // metadataBase: new URL(""),
+  title: "ASL Pest Control Servies",
   description:
-    "San Diego's trusted pest and termite defense. Family-safe treatments for ants, rodents, termites, spiders, roaches, and more — backed by a 100% satisfaction guarantee. Free inspections, fast service.",
+    "Trusted pest and termite defense. Family-safe treatments for ants, rodents, termites, spiders, roaches, and more — backed by a 100% satisfaction guarantee. Free inspections, fast service.",
   icons: {
     icon: "/icon.png",
     apple: "/icon.png",
   },
   openGraph: {
-    title: "Guardian Pest & Termite Defense | San Diego Pest Control",
+    title: "ASL Pest Control Servies",
     description:
-      "Family-safe pest and termite control across San Diego County. Free inspections, same-week service, 100% satisfaction guarantee.",
+      "Family-safe pest and termite control across Chennai region. Free inspections, same-week service, 100% satisfaction guarantee.",
     images: ["/logo.png"],
     type: "website",
   },

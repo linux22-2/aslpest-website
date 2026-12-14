@@ -16,9 +16,9 @@ export async function generateMetadata({
 }): Promise<Metadata> {
   const { slug } = await params;
   const pest = getPest(slug);
-  if (!pest) return { title: "Pest Guide | Guardian Pest & Termite Defense" };
+  if (!pest) return { title: "Pest Guide | ASL Pest Control" };
   return {
-    title: `${pest.name}: Origin, Life Cycle & Damage | Guardian`,
+    title: `${pest.name}: Origin, Life Cycle & Damage | ASL Pest Control`,
     description: pest.meta,
   };
 }
@@ -117,7 +117,7 @@ export default async function PestPage({
 
             {/* How Guardian handles it */}
             <div className="mt-12 rounded-2xl bg-[#16243D] p-8 sm:p-10">
-              <div className="text-xs font-bold text-[#6FBF3F] uppercase tracking-widest mb-3">How Guardian handles it</div>
+              <div className="text-xs font-bold text-[#6FBF3F] uppercase tracking-widest mb-3">How ASL Pest Control handles it</div>
               <p className="text-white/85 text-lg leading-relaxed mb-6">{pest.treatment}</p>
               <a href="/#quote" className="inline-flex items-center justify-center px-6 py-3 rounded-md bg-[#4E9B2D] text-white font-bold hover:bg-[#3E7C23] transition-colors shadow-sm">
                 Book your free inspection →
