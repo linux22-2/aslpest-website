@@ -23,7 +23,7 @@ import { trackLeadFormConversion } from "@/lib/gtag";
 //   return `(${d.slice(0, 3)}) ${d.slice(3, 6)}-${d.slice(6)}`;
 // }
 
-const formatIndianPhone = (value) => {
+const formatIndianPhone = (value: string): string => {
   return value.replace(/\D/g, "").slice(0, 10);
 };
 
