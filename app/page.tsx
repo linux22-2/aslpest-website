@@ -134,7 +134,7 @@ function QuoteForm({ compact = false }: { compact?: boolean }) {
             <input
               type="text"
               inputMode="numeric"
-              pattern="[0-9]{5}"
+              pattern="[0-9]{6}"
               maxLength={6}
               value={zip}
               onChange={(e) => setZip(e.target.value.replace(/\D/g, ""))}
