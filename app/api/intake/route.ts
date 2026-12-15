@@ -45,15 +45,26 @@ export async function POST(request: NextRequest) {
     );
   }
 
-  try {
+  // try {
+  //   await sendLeadNotification(lead);
+  // } catch (error) {
+  //   console.error("Failed to send lead notification email", error);
+  //   return NextResponse.json(
+  //     { error: "We couldn't submit your request. Please call us instead." },
+  //     { status: 502 },
+  //   );
+  // }
+
+  
+try {
     await sendLeadNotification(lead);
   } catch (error) {
-    console.error("Failed to send lead notification email", error);
-    return NextResponse.json(
-      { error: "We couldn't submit your request. Please call us instead." },
-      { status: 502 },
-    );
+    console.warn("Email not configured yet. Lead received:", lead, error);
+    // Allow form submission to succeed even if email isn't set up yet
   }
 
   return NextResponse.json({ ok: true }, { status: 200 });
+
+  return NextResponse.json({ ok: true }, { status: 200 });
 }
+

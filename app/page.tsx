@@ -117,7 +117,7 @@ function QuoteForm({ compact = false }: { compact?: boolean }) {
         <div className="flex flex-col sm:flex-row gap-3">
           <label className="flex-1 text-left">
             <span className="block text-xs font-semibold text-[#16243D] mb-1">Phone <span className="text-[#4E9B2D]">*</span></span>
-            <input
+            {/* <input
               required
               type="tel"
               inputMode="tel"
@@ -125,6 +125,15 @@ function QuoteForm({ compact = false }: { compact?: boolean }) {
               onChange={(e) => setPhone(formatIndianPhone(e.target.value))}
               pattern="[6-9]\d{9}"
               title="Enter a 10-digit Indian phone number"
+              placeholder="9080261957"
+              className="w-full border border-slate-300 rounded-md px-3 py-2.5 text-sm text-[#16243D] focus:outline-none focus:ring-2 focus:ring-[#4E9B2D]/40 focus:border-[#4E9B2D]"
+            /> */}
+            <input
+              required
+              type="tel"
+              inputMode="tel"
+              value={phone}
+              onChange={(e) => setPhone(formatIndianPhone(e.target.value))}
               placeholder="9080261957"
               className="w-full border border-slate-300 rounded-md px-3 py-2.5 text-sm text-[#16243D] focus:outline-none focus:ring-2 focus:ring-[#4E9B2D]/40 focus:border-[#4E9B2D]"
             />
@@ -749,7 +758,7 @@ function FinalCTA() {
               Ready to take back your home?
             </h2>
             <p className="text-white/70 text-lg mb-8 max-w-md">
-              Book your free inspection today. Tell us what&apos;s bugging you and a local Guardian
+              Book your free inspection today. Tell us what&apos;s bugging you and a local
               specialist will reach out within 30 minutes.
             </p>
             <div className="flex flex-col sm:flex-row gap-4">
